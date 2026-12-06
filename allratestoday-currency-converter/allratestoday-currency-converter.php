@@ -2,8 +2,8 @@
 /**
  * Plugin Name:       AllRatesToday Currency Converter
  * Plugin URI:        https://allratestoday.com/widget/
- * Description:       Free currency converter and official central-bank exchange rate widgets. Blocks and shortcodes, no API key needed.
- * Version:           1.0.0
+ * Description:       Currency converter and official central-bank exchange rate widgets (blocks and shortcodes), plus an optional approximate-price line for WooCommerce products.
+ * Version:           1.1.0
  * Requires at least: 6.3
  * Requires PHP:      7.4
  * Author:            AllRatesToday
@@ -19,8 +19,18 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'ARTCC_VERSION', '1.0.0' );
+define( 'ARTCC_VERSION', '1.1.0' );
 define( 'ARTCC_API_BASE', 'https://allratestoday.com' );
+
+/**
+ * WooCommerce add-on (approximate prices in other currencies), only when WooCommerce is active.
+ */
+function artcc_load_woocommerce() {
+	if ( class_exists( 'WooCommerce' ) ) {
+		require_once __DIR__ . '/includes/woocommerce.php';
+	}
+}
+add_action( 'plugins_loaded', 'artcc_load_woocommerce' );
 
 /**
  * Registered settings: an optional API key and the credit-link opt-in.
@@ -120,6 +130,7 @@ function artcc_render_settings_page() {
 						</p>
 					</td>
 				</tr>
+				<?php do_action( 'artcc_settings_rows' ); ?>
 			</table>
 			<?php submit_button(); ?>
 		</form>

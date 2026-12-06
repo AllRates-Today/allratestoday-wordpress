@@ -1,14 +1,14 @@
 === AllRatesToday Currency Converter ===
 Contributors: chathurangac8
-Tags: currency converter, exchange rates, currency, central bank, widget
+Tags: currency converter, exchange rates, woocommerce, central bank, widget
 Requires at least: 6.3
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Free currency converter and official central-bank exchange rate widgets. Blocks and shortcodes, no API key needed.
+Currency converter and official central-bank exchange rate widgets, plus approximate prices in other currencies on WooCommerce products.
 
 == Description ==
 
@@ -16,13 +16,15 @@ Add a currency converter or an official exchange rate to any post, page or widge
 
 **Currency Converter block** — amount, from/to currency and a swap button. Without an API key it uses the official European Central Bank reference rates (30 currencies, updated each working day). Add a free AllRatesToday API key for real-time rates across 160+ currencies.
 
+**WooCommerce approximate prices** — with an API key, each product price can show a line such as "≈ €12.34 · £10.80" in currencies you choose. Display only; checkout stays in your store currency.
+
 **Official Exchange Rate block** — one currency pair exactly as published by a central bank or tax authority, with the publication date: the European Central Bank, Bank of England, Reserve Bank of India, Bank of Japan, Swiss National Bank, HMRC, the US Treasury and 100+ more. Useful for invoices, tax and travel pages that need a citable rate.
 
 * Two blocks: Currency Converter and Official Exchange Rate
 * Shortcodes for classic themes and widget areas
 * Light and dark themes
 * Lightweight: the scripts load only on pages that use a widget
-* No account needed
+* WooCommerce: approximate price in up to 5 other currencies under each product price
 
 = Shortcodes =
 
@@ -71,9 +73,11 @@ Tick **Show the credit link** in Settings → AllRatesToday. The free service re
 
 The Official Exchange Rate widget shows the rate exactly as the named central bank or tax authority published it, with its publication date. Check which publisher and date your rules require.
 
-= Can I show prices in a visitor's currency on WooCommerce? =
+= Can I show prices in other currencies on WooCommerce? =
 
-The plugin shows a converter beside your content. To convert product prices themselves, use the server-side snippet in the [WordPress and WooCommerce guide](https://allratestoday.com/docs/integrations/wordpress/), which keeps your API key private.
+Yes. With WooCommerce active and an API key saved, tick **WooCommerce prices** in Settings → AllRatesToday and list up to 5 currencies. Each product price then gets a line such as "≈ €12.34 · £10.80". It is display only: the cart, checkout and the amount charged stay in your store currency. Rates are fetched on your server (the key is not sent to the browser) and cached for an hour.
+
+To charge customers in other currencies, use a multi-currency plugin; the [WordPress and WooCommerce guide](https://allratestoday.com/docs/integrations/wordpress/) shows how to feed it rates.
 
 == Screenshots ==
 
@@ -83,10 +87,16 @@ The plugin shows a converter beside your content. To convert product prices them
 
 == Changelog ==
 
+= 1.1.0 =
+* WooCommerce: optional approximate price in up to 5 other currencies under product prices (display only, server-side rates cached for an hour).
+
 = 1.0.0 =
 * First release: Currency Converter and Official Exchange Rate blocks and shortcodes.
 
 == Upgrade Notice ==
+
+= 1.1.0 =
+Adds an optional approximate-price line for WooCommerce products.
 
 = 1.0.0 =
 First release.

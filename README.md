@@ -1,6 +1,6 @@
 # AllRatesToday Currency Converter — WordPress plugin
 
-Source of the [AllRatesToday Currency Converter](https://wordpress.org/plugins/allratestoday-currency-converter/) plugin: a currency converter block and an official central-bank exchange rate block, with matching shortcodes. No API key needed.
+Source of the [AllRatesToday Currency Converter](https://wordpress.org/plugins/allratestoday-currency-converter/) plugin: a currency converter block and an official central-bank exchange rate block, with matching shortcodes, plus an optional approximate-price line for WooCommerce products.
 
 The plugin lives in [`allratestoday-currency-converter/`](allratestoday-currency-converter/). See its [`readme.txt`](allratestoday-currency-converter/readme.txt) for features, shortcodes and the external-service disclosure.
 
