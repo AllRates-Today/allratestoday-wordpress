@@ -71,6 +71,16 @@ Tick **Show the credit link** in Settings → AllRatesToday. The free service re
 
 The Official Exchange Rate widget shows the rate exactly as the named central bank or tax authority published it, with its publication date. Check which publisher and date your rules require.
 
+= Can I show prices in a visitor's currency on WooCommerce? =
+
+The plugin shows a converter beside your content. To convert product prices themselves, use the server-side snippet in the [WordPress and WooCommerce guide](https://allratestoday.com/docs/integrations/wordpress/), which keeps your API key private.
+
+== Screenshots ==
+
+1. Currency Converter block (light theme) with the ECB reference rate and its date.
+2. Official Exchange Rate block showing one pair as the European Central Bank published it.
+3. Both widgets in the dark theme.
+
 == Changelog ==
 
 = 1.0.0 =
